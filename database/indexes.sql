@@ -1,0 +1,17 @@
+CREATE UNIQUE INDEX memberships_email_uq ON memberships (lower(email));
+CREATE UNIQUE INDEX profiles_email_uq ON profiles (lower(email));
+CREATE INDEX memberships_name_idx ON memberships (lower(full_name));
+CREATE INDEX memberships_filter_idx ON memberships (category, status) WHERE archived_at IS NULL;
+CREATE INDEX memberships_university_idx ON memberships (lower(university));
+CREATE INDEX memberships_department_idx ON memberships (lower(department));
+CREATE INDEX memberships_batch_idx ON memberships (batch);
+CREATE INDEX education_member_idx ON education (membership_id);
+CREATE INDEX career_member_idx ON career (membership_id);
+CREATE UNIQUE INDEX invitations_one_open_uq ON invitations (membership_id) WHERE used_at IS NULL AND revoked_at IS NULL;
+CREATE INDEX invitations_created_idx ON invitations (created_at DESC);
+CREATE INDEX news_published_idx ON news (published, published_at DESC);
+CREATE INDEX events_start_idx ON events (published, starts_at);
+CREATE INDEX notifications_user_idx ON notifications (user_id, created_at DESC);
+CREATE INDEX audit_created_idx ON audit_logs (created_at DESC);
+CREATE INDEX import_rows_batch_idx ON import_rows (batch_id, row_number);
+CREATE UNIQUE INDEX committees_current_uq ON committees (is_current) WHERE is_current;

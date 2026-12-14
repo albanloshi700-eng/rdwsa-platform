@@ -1,0 +1,8 @@
+.auth { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); min-height: 100vh; }
+.auth-art { background: var(--teal) url(/assets/images/shatranji.svg) center / cover no-repeat; }
+.auth-main { display: flex; flex-direction: column; justify-content: center; padding: 3rem clamp(1.25rem, 6vw, 5rem); }
+.auth-box { width: 100%; max-width: 27rem; }
+.auth-box .brand { margin-bottom: 2.25rem; }
+.auth-box .btn[type="submit"] { width: 100%; margin-bottom: 1rem; }
+.verify { max-width: 28rem; margin: 3rem auto; padding: 0 1.25rem; }
+@media (max-width: 800px) { .auth { grid-template-columns: 1fr; grid-template-rows: 7rem 1fr; } .auth-main { justify-content: flex-start; padding-top: 2rem; } }

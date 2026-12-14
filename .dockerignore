@@ -1,0 +1,5 @@
+**/.env
+**/__pycache__
+**/dev_outbox
+**/dev_storage
+.git

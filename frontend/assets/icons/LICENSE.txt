@@ -1,0 +1,2 @@
+Icons: Lucide (https://lucide.dev), ISC licence.
+Fonts: Source Sans 3 and Source Serif 4, SIL Open Font Licence 1.1.
